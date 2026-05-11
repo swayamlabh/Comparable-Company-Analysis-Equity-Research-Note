@@ -1,0 +1,10 @@
+company,ticker,subsector,share_price,shares_outstanding_m,market_cap_m,total_debt_m,cash_m,enterprise_value_m,forward_revenue_m,forward_ebitda_m,forward_net_income_m,ev_revenue,ev_ebitda,pe
+FitLife Studios,FLS,Boutique Fitness,38.50,72.0,2772.0,520.0,180.0,3112.0,1290.0,250.0,132.0,2.41,12.45,21.00
+ActiveWell Group,AWG,Connected Wellness,54.20,64.0,3468.8,710.0,260.0,3918.8,1625.0,335.0,168.0,2.41,11.70,20.65
+MotionWorks,MWK,Health Clubs,27.10,96.0,2601.6,890.0,140.0,3351.6,1510.0,290.0,118.0,2.22,11.56,22.05
+CorePulse,CPU,Digital Fitness,44.80,58.0,2598.4,340.0,220.0,2718.4,990.0,225.0,124.0,2.75,12.08,20.95
+Peak Performance,PPF,Athletic Training,31.60,84.0,2654.4,610.0,190.0,3074.4,1345.0,255.0,121.0,2.29,12.06,21.94
+WellnessPro,WPR,Wellness Platform,63.00,52.0,3276.0,480.0,310.0,3446.0,1425.0,305.0,151.0,2.42,11.30,21.70
+Median Peer,MEDIAN,Summary,,,,,,,,,,,2.41,12.06,21.70
+Mean Peer,MEAN,Summary,,,,,,,,,,,2.42,11.86,21.38
+Apex Fitness Holdings,AFH,Subject Company,22.00,120.0,2640.0,520.0,160.0,3000.0,1250.0,260.0,145.0,2.40,11.54,18.21
